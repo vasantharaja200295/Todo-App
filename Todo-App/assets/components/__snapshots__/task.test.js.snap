@@ -1,0 +1,47 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`Task Component should match snapshot 1`] = `
+<View
+  style={
+    {
+      "backgroundColor": "#FFF",
+      "borderRadius": 10,
+      "marginBottom": 10,
+      "padding": 15,
+    }
+  }
+>
+  <View
+    style={
+      {
+        "alignItems": "center",
+        "flexDirection": "row",
+        "flexWrap": "wrap",
+      }
+    }
+  >
+    <View
+      style={
+        {
+          "borderColor": "#30B5DF",
+          "borderRadius": 50,
+          "borderWidth": 5,
+          "height": 20,
+          "marginRight": 15,
+          "width": 20,
+        }
+      }
+    />
+    <Text
+      style={
+        {
+          "fontSize": 16,
+          "maxWidth": "90%",
+        }
+      }
+    >
+      Sample Task
+    </Text>
+  </View>
+</View>
+`;

@@ -1,0 +1,116 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`App Component should match snapshot 1`] = `
+<View
+  style={
+    {
+      "backgroundColor": "#E4E4E4",
+      "flex": 1,
+    }
+  }
+>
+  <View
+    style={
+      {
+        "paddingHorizontal": 15,
+        "paddingTop": 50,
+      }
+    }
+  >
+    <Text
+      style={
+        {
+          "fontSize": 32,
+          "fontWeight": "bold",
+        }
+      }
+    >
+      Todo List
+    </Text>
+  </View>
+  <RCTScrollView
+    style={
+      {
+        "marginBottom": 60,
+        "marginTop": 20,
+        "paddingHorizontal": 15,
+      }
+    }
+  >
+    <View />
+  </RCTScrollView>
+  <View
+    onLayout={[Function]}
+    style={
+      [
+        {
+          "alignItems": "center",
+          "bottom": 0,
+          "flexDirection": "row",
+          "height": 60,
+          "justifyContent": "flex-start",
+          "position": "absolute",
+          "width": "100%",
+        },
+        {
+          "paddingBottom": 0,
+        },
+      ]
+    }
+  >
+    <TextInput
+      onChangeText={[Function]}
+      placeholder="Write a task.."
+      style={
+        {
+          "backgroundColor": "#fff",
+          "borderColor": "#30B5DF",
+          "borderRadius": 10,
+          "borderWidth": 2,
+          "fontSize": 16,
+          "height": 45,
+          "marginLeft": 15,
+          "paddingHorizontal": 15,
+          "textAlign": "center",
+          "width": 300,
+        }
+      }
+    />
+    <View
+      accessible={true}
+      collapsable={false}
+      focusable={true}
+      onClick={[Function]}
+      onResponderGrant={[Function]}
+      onResponderMove={[Function]}
+      onResponderRelease={[Function]}
+      onResponderTerminate={[Function]}
+      onResponderTerminationRequest={[Function]}
+      onStartShouldSetResponder={[Function]}
+      style={
+        {
+          "alignItems": "center",
+          "backgroundColor": "#fff",
+          "borderRadius": 40,
+          "height": 50,
+          "marginLeft": 20,
+          "opacity": 1,
+          "width": 50,
+        }
+      }
+    >
+      <Text
+        style={
+          {
+            "color": "#767676",
+            "fontSize": 36,
+            "textAlign": "center",
+          }
+        }
+      >
+        +
+      </Text>
+    </View>
+  </View>
+</View>
+`;
